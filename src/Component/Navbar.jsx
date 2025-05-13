@@ -42,8 +42,8 @@ const Navbar = () => {
       </ul>
     </div>
     <div className='flex'>
-        <img className='h-10 hidden lg:block'  src='C001-assets/logo.png'></img>
-        <Link to='/' className='text-2xl m-1'>Phudu</Link>
+        <img className='h-8 hidden lg:block'  src='C001-assets/logo.png'></img>
+        <Link to='/' className='text-2xl mx-1'>Phudu</Link>
     </div>
   </div>
   <div className="navbar-center hidden lg:flex">

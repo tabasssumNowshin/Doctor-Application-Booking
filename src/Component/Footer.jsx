@@ -3,12 +3,18 @@ import { FaFacebook } from "react-icons/fa";
 import { SiGmail } from "react-icons/si";
 import { FaLinkedin } from "react-icons/fa";
 import { FaGithub } from "react-icons/fa6";
+import { Link } from 'react-router';
 
 import { NavLink } from 'react-router';
 const Footer = () => {
     return (
         <div>
             <footer className="footer footer-horizontal footer-center bg-base-200 text-base-content rounded p-10">
+               <div className='flex'>
+                    <img className='h-8 hidden lg:block'  src='C001-assets/logo.png'></img>
+                    <Link to='/' className='text-2xl m-1'>Phudu</Link>
+                </div>
+            
   <nav className="grid grid-flow-col gap-4">
     
     <NavLink to='/' className={({ isActive }) =>
@@ -41,7 +47,7 @@ const Footer = () => {
     <a href='https://www.linkedin.com/in/nowshin-tabassum-386221335/'
     >
     <FaLinkedin  size='20' /></a>
-    
+
     <a href='https://github.com/tabasssumNowshin'>
     <FaGithub  size='20' /></a>
       
