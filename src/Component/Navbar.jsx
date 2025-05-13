@@ -3,9 +3,10 @@ import { Link, NavLink } from 'react-router';
 
 const Navbar = () => {
     return (
-        <div >
-<div className="navbar p-0  bg-base-100 shadow-sm">
-  <div className="navbar-start ">
+        <div className='bg-base-100 shadow-sm'>
+<div className="navbar p-0  max-w-screen-2xl mx-auto px-8 md:px-12 lg:px-16 xl:px-24">               
+
+  <div className="navbar-start">
     <div className="dropdown">
       <div tabIndex={0} role="" className="cursor-pointer lg:hidden">
         <svg xmlns="http://www.w3.org/2000/svg" className="h-5 w-5" fill="none" viewBox="0 0 24 24" stroke="currentColor"> <path strokeLinecap="round" strokeLinejoin="round" strokeWidth="2" d="M4 6h16M4 12h8m-8 6h16" /> </svg>

@@ -1,9 +1,10 @@
 import React from 'react';
+import Herobanner from '../Component/Herobanner';
 
 const Home = () => {
     return (
         <div>
-            <h1>hero section</h1>
+            <Herobanner/>
             
         </div>
     );
