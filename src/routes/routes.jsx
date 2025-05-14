@@ -14,7 +14,9 @@ const router = createBrowserRouter([
     children:[
         {
             path:'/',
-            element: <Home/>
+            element: <Home/>,
+            hydrateFallbackElement: <p>Loading, please wait....</p>,
+            loader: ()=> fetch('doctor.json'),
         },
         {
         path: "/blogs",

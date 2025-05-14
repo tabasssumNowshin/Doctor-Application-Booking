@@ -11,7 +11,7 @@ const Footer = () => {
         <div>
             <footer className="footer footer-horizontal footer-center bg-base-200 text-base-content rounded p-10">
                <div className='flex'>
-                    <img className='h-8 hidden lg:block'  src='C001-assets/logo.png'></img>
+                    <img className='h-8 '  src='C001-assets/logo.png'></img>
                     <Link to='/' className='text-2xl m-1'>Phudu</Link>
                 </div>
             

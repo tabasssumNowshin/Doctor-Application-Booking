@@ -9,7 +9,7 @@
     "experience": "15 years",
     "registration_number": "12345",
     "fee": "$150",
-    "image": "https://example.com/images/dr_john_doe.jpg"
+    "image": "https://i.postimg.cc/kXWJ9xTQ/doctor-sample.png "
   },
   {
     "id": 2,
@@ -21,7 +21,7 @@
     "experience": "10 years",
     "registration_number": "67890",
     "fee": "$200",
-    "image": "https://example.com/images/dr_jane_smith.jpg"
+    "image": "https://i.postimg.cc/kXWJ9xTQ/doctor-sample.png"
   },
   {
     "id": 3,
@@ -33,7 +33,7 @@
     "experience": "12 years",
     "registration_number": "11223",
     "fee": "$100",
-    "image": "https://example.com/images/dr_emily_johnson.jpg"
+    "image": "https://i.postimg.cc/kXWJ9xTQ/doctor-sample.png"
   },
   {
     "id": 4,
@@ -45,7 +45,7 @@
     "experience": "8 years",
     "registration_number": "44556",
     "fee": "$250",
-    "image": "https://example.com/images/dr_michael_brown.jpg"
+    "image": "https://i.postimg.cc/kXWJ9xTQ/doctor-sample.png"
   },
   {
     "id": 5,
@@ -57,7 +57,7 @@
     "experience": "18 years",
     "registration_number": "77889",
     "fee": "$180",
-    "image": "https://example.com/images/dr_sophia_davis.jpg"
+    "image": "https://i.postimg.cc/kXWJ9xTQ/doctor-sample.png"
   },
   {
     "id": 6,
@@ -69,7 +69,7 @@
     "experience": "7 years",
     "registration_number": "22334",
     "fee": "$120",
-    "image": "https://example.com/images/dr_william_clark.jpg"
+    "image": "https://i.postimg.cc/kXWJ9xTQ/doctor-sample.png"
   },
   {
     "id": 7,
@@ -81,7 +81,7 @@
     "experience": "11 years",
     "registration_number": "33445",
     "fee": "$130",
-    "image": "https://example.com/images/dr_olivia_martinez.jpg"
+    "image": "https://i.postimg.cc/kXWJ9xTQ/doctor-sample.png"
   },
   {
     "id": 8,
@@ -93,7 +93,7 @@
     "experience": "14 years",
     "registration_number": "55667",
     "fee": "$220",
-    "image": "https://example.com/images/dr_henry_wilson.jpg"
+    "image": "https://i.postimg.cc/kXWJ9xTQ/doctor-sample.png"
   },
   {
     "id": 9,
@@ -105,7 +105,7 @@
     "experience": "9 years",
     "registration_number": "66778",
     "fee": "$140",
-    "image": "https://example.com/images/dr_chloe_taylor.jpg"
+    "image": "https://i.postimg.cc/kXWJ9xTQ/doctor-sample.png"
   },
   {
     "id": 10,
@@ -117,7 +117,7 @@
     "experience": "13 years",
     "registration_number": "77889",
     "fee": "$200",
-    "image": "https://example.com/images/dr_liam_harris.jpg"
+    "image": "https://i.postimg.cc/kXWJ9xTQ/doctor-sample.png"
   },
   {
     "id": 11,
@@ -129,7 +129,7 @@
     "experience": "10 years",
     "registration_number": "88990",
     "fee": "$300",
-    "image": "https://example.com/images/dr_ella_lopez.jpg"
+    "image": "https://i.postimg.cc/kXWJ9xTQ/doctor-sample.png"
   },
   {
     "id": 12,
@@ -141,6 +141,6 @@
     "experience": "6 years",
     "registration_number": "99001",
     "fee": "$180",
-    "image": "https://example.com/images/dr_noah_walker.jpg"
+    "image": "https://i.postimg.cc/kXWJ9xTQ/doctor-sample.png"
   }
 ]
