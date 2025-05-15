@@ -34,7 +34,7 @@ const Doctorcontainer = ({doctors}) => {
           setviewAll(prv => !prv)
           if (viewAll) window.scrollTo(0, 400)
         }}
-     className="btn  btn-primary mt-6 rounded-full mx-150 ">{viewAll ? 'View Less Doctor' : 'View All Doctor'} </button>
+     className="btn  btn-primary mt-6 rounded-full lg:mx-150 ">{viewAll ? 'View Less Doctor' : 'View All Doctor'} </button>
         
             
             

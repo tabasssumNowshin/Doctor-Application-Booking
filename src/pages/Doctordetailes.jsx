@@ -26,7 +26,7 @@ const Doctordetailes = () => {
         </div>
 
         <div className='mt-10'>
-            <div className="card h-[500px] p-6 lg:card-side bg-base-200 shadow-sm">
+            <div className="card lg:h-[500px] p-6 lg:card-side bg-base-200 shadow-sm">
   <figure>
     <img
       className='' src={image}
