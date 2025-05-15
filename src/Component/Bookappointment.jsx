@@ -16,9 +16,10 @@ const Bookappointment = ({ appointment, handleRemoveAppointment }) => {
                     <p className='text-lg font-medium text-[#0F0F0F99]'>Appointment Fee : {fee} Taka + Vat</p>
                 </div>
             </div>
-            <hr className="w-full border-t border-dashed border-gray-300 my-2 lg:my-4" />
+            <div className="w-full border-t border-dashed border-gray-300 my-2 lg:my-4" />
             <div className='flex justify-center items-center'>
-                <button onClick={() => handleRemoveAppointment(id)} className='bg-white border-1 border-[#FF0000] w-full px-5 py-3 rounded-[99px] text-[#FF0000] text-xl font-semibold cursor-pointer'>Cancel Appointment</button>
+                <button onClick={() =>{ handleRemoveAppointment(id);window.scrollTo(0, 0)}} className='bg-white border-1 border-[#FF0000] w-full px-5 py-3 rounded-[99px] text-[#FF0000] text-xl font-semibold cursor-pointer'>
+                    Cancel Appointment</button>
             </div>
         </div>
     );

@@ -25,7 +25,7 @@ const Doctordetailes = () => {
         <p className='font-medium mt-4 mb-32 text-center '><span className='font-bold text-red-500 text-lg'>{name}</span> is a highly skilled and board-certified dermatologist with over {experience} of experience specializing in {specialties}. She completed her medical education with {education} and has been dedicated to providing advanced and personalized skin care solutions.</p>
         </div>
 
-        <div className='mt-18'>
+        <div className='mt-10'>
             <div className="card h-[500px] p-6 lg:card-side bg-base-200 shadow-sm">
   <figure>
     <img

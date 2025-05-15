@@ -25,7 +25,7 @@ const router = createBrowserRouter([
                 path: "blogs",
                 Component: Blogs,
                 hydrateFallbackElement: <Spinnerloader/>,
-                loader: () => fetch('../blogs.json'),
+                
         },
         
 

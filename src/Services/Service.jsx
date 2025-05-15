@@ -2,11 +2,11 @@
 import React from "react";
 import Counter from "./counter";
 
-const Success = () => {
+const Service = () => {
   return (
-    <div className="mx-4 xl:mx-40">
+    <div className="mx-4 xl:mx-40 ">
       <div className="text-center">
-        <p className="text-3xl font-bold mt-26">
+        <p className="text-3xl font-bold mt-16">
           We Provide Best Medical Services
         </p>
         <p className="text-lg">
@@ -21,4 +21,4 @@ const Success = () => {
   );
 };
 
-export default Success;
+export default Service;

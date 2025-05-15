@@ -84,7 +84,7 @@ const Myappointment = () => {
                 and cooperation.
             </p>
             <button
-                onClick={handleBookAppointment}
+                onClick={()=>{handleBookAppointment();window.scrollTo(0, 400)} }
                 className={`${getButtonStyle()} cursor-pointer rounded-2xl lg:rounded-full w-full text-white text-xl px-2 py-4 mt-10 mb-6`}
             >
                 {getButtonText()}

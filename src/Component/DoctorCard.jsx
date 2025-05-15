@@ -28,7 +28,8 @@ const DoctorCard = ({ doctor }) => {
         </div>
         <div className="border-dashed w-full border-t border-[#0F0F0F]/20 mb-2"></div>
     <div className="card-actions justify-center">
-        <Link to={`/doctordetails/${id}`}>
+        <Link to={`/doctordetails/${id}`}
+        onClick={() => window.scrollTo(0, 0)}>
       <button className="btn btn-outline btn-primary rounded-full ">View Details</button>
       </Link>
     </div>
