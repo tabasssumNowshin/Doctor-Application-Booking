@@ -2,7 +2,7 @@ import React from 'react';
 import { FaRegRegistered } from "react-icons/fa";
 import { Link } from 'react-router';
 const DoctorCard = ({ doctor }) => {
-   const { name, image, education,experience,registration_number } = doctor || {}
+   const {id, name, image, education,experience,registration_number } = doctor || {}
   return (
     <div className='' >
     <div className='card  w-[320px]   shadow-sm mt-10'>
@@ -27,7 +27,7 @@ const DoctorCard = ({ doctor }) => {
           </p>
         </div>
     <div className="card-actions justify-center">
-        <Link to='/doctordetails'>
+        <Link to={`/doctordetails/${id}`}>
       <button className="btn btn-outline btn-primary rounded-full">View Details</button>
       </Link>
     </div>

@@ -1,10 +1,17 @@
-import React from 'react';
+
+import Blogcontainer from "../Component/Blogcontainer";
 
 const Blogs = () => {
     return (
         <div>
-            <hq1>blogs</hq1>
-            
+            <div className="text-center">
+                <h1 className='text-4xl font-extrabold mt-15'>Blogs</h1>
+                <p className='text-gray-500 mt-5 mb-12'>
+                    Let's explore some basic concept that will make you a good
+                    developer
+                </p>
+            </div>
+            <Blogcontainer />
         </div>
     );
 };

@@ -6,36 +6,44 @@ import Error from '../pages/Error.jsx';
 import Blogs from '../pages/Blogs.jsx';
 import Mybooking from '../pages/Mybooking.jsx';
 import Doctordetailes from '../pages/Doctordetailes.jsx';
+import Nodoctor from '../Component/Nodoctor.jsx';
+import Spinnerloader from '../Component/Spinnerloader.jsx';
 const router = createBrowserRouter([
   {
     path: "/",
     Component: Mainlayout,
-    errorElement:<Error/>,
+    errorElement: <Error/>,
     children:[
         {
             path:'/',
             element: <Home/>,
-            hydrateFallbackElement: <p>Loading, please wait....</p>,
-            loader: ()=> fetch('doctor.json'),
+            hydrateFallbackElement: <Spinnerloader/>,
+            loader: ()=> fetch('../doctor.json'),
         },
+        
         {
-        path: "/blogs",
-        Component:Blogs,
+                path: "blogs",
+                Component: Blogs,
+                hydrateFallbackElement: <Spinnerloader/>,
+                loader: () => fetch('../blogs.json'),
+        },
         
 
-        },
+       
         {
             path: "/mybooking",
             element:<Mybooking/>
         },
+       
         {
-            path: "/doctordetails",
-            element:<Doctordetailes/>
-        },
-        {
-            path: "/error",
-            element:<Error/>
-        },
+        path: '/doctordetails/:id',
+        errorElement:<Nodoctor/>,
+        element: <Doctordetailes />,
+        hydrateFallbackElement: <Spinnerloader/>,
+        loader: () => fetch('../doctor.json'),
+      },
+          
+        
 
     ]
   },
