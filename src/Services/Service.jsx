@@ -6,10 +6,10 @@ const Success = () => {
   return (
     <div className="mx-4 xl:mx-40">
       <div className="text-center">
-        <p className="text-[40px] font-bold">
+        <p className="text-3xl font-bold mt-26">
           We Provide Best Medical Services
         </p>
-        <p>
+        <p className="text-lg">
           Our platform connects you with verified, experienced doctors across
           various specialties — all at your convenience.
         </p>

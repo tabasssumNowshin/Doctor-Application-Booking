@@ -16,15 +16,17 @@ const Doctorcontainer = ({doctors}) => {
     
     
     return (
-        <div className=' py-12'>
-            <div >
-            <h1 className='text-xl font-bold text-center'>Our Best Doctors</h1>
-            <p className='text-center'>Our platform connects you with verified, experienced doctors across various specialties — all at your convenience. Whether it's a <br /> routine checkup or urgent consultation, book appointments in minutes and receive quality care you can trust.</p>
-            <div className='grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8 '>
+        <div className=' '>
+            <div className='bg-gray-200 py-20 mt-20' >
+            <h1 className='text-2xl font-bold text-center'>Our Best Doctors</h1>
+            <p className='text-center text-lg mb-2'>Our platform connects you with verified, experienced doctors across various specialties — all at your convenience. Whether it's a <br /> routine checkup or urgent consultation, book appointments in minutes and receive quality care you can trust.</p>
+            <div className=''>
+              <div className='grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8 '>
                  {displaydoctor.map(doctor => (
           <DoctorCard key={doctor.id} doctor={doctor} />
         ))}
 
+            </div>
             </div>
         
         <button 
@@ -32,7 +34,7 @@ const Doctorcontainer = ({doctors}) => {
           setviewAll(prv => !prv)
           if (viewAll) window.scrollTo(0, 400)
         }}
-     className="btn  btn-primary mt-4 rounded-full ">{viewAll ? 'View Less Doctor' : 'View All Doctor'} </button>
+     className="btn  btn-primary mt-6 rounded-full mx-150 ">{viewAll ? 'View Less Doctor' : 'View All Doctor'} </button>
         
             
             

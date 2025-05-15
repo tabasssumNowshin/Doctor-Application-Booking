@@ -12,10 +12,10 @@ const Footer = () => {
             <footer className="footer footer-horizontal footer-center bg-base-200 text-base-content rounded p-10">
                <div className='flex'>
                     <img className='h-8 '  src='../C001-assets/logo.png'></img>
-                    <Link to='/' className='text-2xl m-1'>Phudu</Link>
+                    <Link to='/' className='text-2xl m-1 font-bold'>Phudu</Link>
                 </div>
             
-  <nav className="grid grid-flow-col gap-4">
+  <nav className="grid grid-flow-col gap-4 text-lg">
     
     <NavLink to='/' className={({ isActive }) =>
          isActive ? 'bg-sky-500' : ''
@@ -41,15 +41,15 @@ const Footer = () => {
   <nav>
     <div className="grid grid-flow-col gap-4">
     <a href='https://www.facebook.com/share/19Um3kU9oX/?mibextid=qi2Omg'>
-    <FaFacebook size='20' /></a>
+    <FaFacebook size='25' /></a>
     <a href='nusaiba4047@gmail.com'>
-   <SiGmail size='20' /></a>
+   <SiGmail size='25' /></a>
     <a href='https://www.linkedin.com/in/nowshin-tabassum-386221335/'
     >
-    <FaLinkedin  size='20' /></a>
+    <FaLinkedin  size='25' /></a>
 
     <a href='https://github.com/tabasssumNowshin'>
-    <FaGithub  size='20' /></a>
+    <FaGithub  size='25' /></a>
       
     </div>
   </nav>

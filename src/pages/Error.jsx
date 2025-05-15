@@ -7,14 +7,14 @@ const Error = () => {
     return (
         <div>
             <Navbar/>
-            <div className='max-w-[380px] mx-auto lg:max-w-[1440px] min-h-screen'>
+            <div className='max-w-screen-2xl mx-auto px-8 md:px-12 lg:px-16 xl:px-24'>
             
-            <div className='flex flex-col justify-center items-center mt-35'>
-                <p className='text-2xl text-[#176AE5] font-semibold'>OOPS...</p>
-                <h1 className='text-[180px] text-[#176AE5] font-bold mt-[-40px]'>404</h1>
-                <h1 className='text-[40px] text-[#176AE5] font-bold mt-[-30px]'>Page Not Found</h1>
+            <div className='flex flex-col justify-center items-center mt-20'>
+                <p className='text-4xl text-pink-800 font-semibold'>Sorry...</p>
+                <h1 className='text-9xl text-pink-800 font-bold mt-4'>404</h1>
+                <h1 className='text-5xl text-pink-800 font-bold mt-2'>Page Not Found</h1>
                 <Link to={"/"}>
-                    <button className='bg-[#176AE5] text-white text-2xl px-5 py-3 rounded-[99px] mt-14 cursor-pointer'>Back to Home</button>
+                    <button className='bg-pink-600 text-white text-xl px-5 py-2 rounded-full mt-14 mb-14 cursor-pointer'>Back to Home</button>
                 </Link>
             </div>
         </div>

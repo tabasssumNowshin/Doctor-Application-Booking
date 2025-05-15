@@ -20,11 +20,13 @@ const Doctordetailes = () => {
  return (
     <div className='mb-36' >
         
-        <h1 className='text-2xl font-bold text-center mt-8 '>Doctor's Profile Details</h1>
-        <p className='font-medium mt-4 mb-32'><span className='font-bold text-red-500'>{name}</span> is a highly skilled and board-certified dermatologist with over {experience} of experience specializing in {specialties}. She completed her medical education with {education} and has been dedicated to providing advanced and personalized skin care solutions.</p>
+        <div className='bg-white px-2 py-2 mt-4 rounded-2xl'>
+          <h1 className='text-2xl font-bold text-center mt-8 '>Doctor's Profile Details</h1>
+        <p className='font-medium mt-4 mb-32 text-center '><span className='font-bold text-red-500 text-lg'>{name}</span> is a highly skilled and board-certified dermatologist with over {experience} of experience specializing in {specialties}. She completed her medical education with {education} and has been dedicated to providing advanced and personalized skin care solutions.</p>
+        </div>
 
         <div className='mt-18'>
-            <div className="card p-6 lg:card-side bg-base-200 shadow-sm">
+            <div className="card h-[500px] p-6 lg:card-side bg-base-200 shadow-sm">
   <figure>
     <img
       className='' src={image}
@@ -35,6 +37,7 @@ const Doctordetailes = () => {
     <p className='text-xl '>{education}</p>
     <p className='mt-2 text-lg'><span className='text-lg font-medium'>Specialities: </span>{specialties}</p>
     <p className='text-lg'><span className='font-medium text-lg'>Designation:</span>{designation}</p>
+    <p className='text-lg'><span className='font-medium text-lg'>experience:</span>{experience}</p>
     <p className='text-lg'><span className='font-medium text-lg'>Working at : <br/></span>{workplace}</p>
     <div className="border-dashed w-full border-t border-[#0F0F0F] mt-8"></div>
     <p className='my-4'><span className='font-medium text-lg'>Reg.no:</span> {registration_number}</p>
@@ -51,7 +54,7 @@ const Doctordetailes = () => {
                         
                         
       </div>
-      <p className='mt-6 text-blue-400 font-medium'>,<span className='font-bold'>Consultation Fee: </span>Taka {fee} <span className='text-black'>(incl.VAT)</span> Per Consultation</p>
+      <p className='mt-6 text-blue-400 font-medium text-lg'>,<span className='font-bold text-xl'>Consultation Fee: </span>Taka {fee} <span className='text-black'>(incl.VAT)</span> Per Consultation</p>
     
     
 
